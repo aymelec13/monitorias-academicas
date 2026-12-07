@@ -1,0 +1,95 @@
+.registro {
+    position: sticky;
+    top: 20px;
+    padding: 24px;
+    background: #ffffff;
+    border-top: 6px solid #2a9d8f;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(30, 58, 95, 0.1);
+}
+
+.registro__titulo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.8rem;
+}
+
+.registro__materia {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 16px 0;
+    padding: 14px 16px;
+    color: #5b7189;
+    background: #f5f8fb;
+    border: 2px dashed #d6e2ee;
+    border-radius: 12px;
+}
+
+.registro__asignatura {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: #1e3a5f;
+}
+
+.registro__vacio {
+    font-style: italic;
+}
+
+.registro__form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.registro__form label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 700;
+    font-size: 0.95rem;
+}
+
+.registro__form input,
+.registro__form select {
+    padding: 10px 14px;
+    font-size: 1rem;
+    color: #1e3a5f;
+    background: #ffffff;
+    border: 2px solid #d6e2ee;
+    border-radius: 10px;
+    outline: none;
+}
+
+.registro__form input:focus,
+.registro__form select:focus {
+    border-color: #2a9d8f;
+}
+
+.registro__btn {
+    padding: 14px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #ffffff;
+    background: #2a9d8f;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: background 0.15s ease;
+}
+
+.registro__btn:hover:not(:disabled) {
+    background: #21867a;
+}
+
+.registro__btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.registro__mensaje {
+    margin-top: 14px;
+    padding: 12px 14px;
+    font-weight: 700;
+    background: #e8f6f4;
+    border-radius: 10px;
+}
